@@ -1,0 +1,45 @@
+.portfolio {
+  background: #0a0a0a;
+  color: #e5e5e5;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+main {
+  width: 100%;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  color: #00ff88;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.section-line {
+  width: 100px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, #00ff88, transparent);
+  margin: 0 auto;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #999;
+  max-width: 600px;
+  margin: 20px auto 0;
+  line-height: 1.6;
+}
