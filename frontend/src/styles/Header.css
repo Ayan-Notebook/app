@@ -32,6 +32,7 @@
   align-items: center;
   gap: 2px;
   transition: transform 0.3s ease;
+  text-decoration: none;
 }
 
 .logo:hover {
