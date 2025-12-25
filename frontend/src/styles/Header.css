@@ -65,6 +65,8 @@
   padding: 8px 16px;
   position: relative;
   transition: color 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
 }
 
 .nav-link::after {
