@@ -1,11 +1,12 @@
-.projects-section {
-  padding: 100px 40px;
-  background: #0a0a0a;
+.projects-page {
+  min-height: calc(100vh - 80px);
 }
 
 .projects-container {
   max-width: 1400px;
   margin: 0 auto;
+  padding: 60px 40px 100px;
+  background: #0a0a0a;
 }
 
 .projects-grid {
@@ -139,6 +140,10 @@
 }
 
 @media (max-width: 768px) {
+  .projects-container {
+    padding: 40px 20px 60px;
+  }
+
   .projects-grid {
     grid-template-columns: 1fr;
   }
@@ -149,10 +154,6 @@
 }
 
 @media (max-width: 568px) {
-  .projects-section {
-    padding: 60px 20px;
-  }
-
   .project-card {
     padding: 30px;
   }

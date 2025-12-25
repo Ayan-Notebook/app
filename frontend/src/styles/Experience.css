@@ -1,22 +1,12 @@
-.experience-section {
-  padding: 100px 40px;
-  background: #0f0f0f;
-  position: relative;
-}
-
-.experience-section::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(0, 255, 136, 0.3), transparent);
+.experience-page {
+  min-height: calc(100vh - 80px);
 }
 
 .experience-container {
   max-width: 1200px;
   margin: 0 auto;
+  padding: 60px 40px 100px;
+  background: #0f0f0f;
 }
 
 .experience-timeline {
@@ -152,6 +142,10 @@
 }
 
 @media (max-width: 968px) {
+  .experience-container {
+    padding: 40px 20px 60px;
+  }
+
   .experience-timeline::before {
     left: 15px;
   }
@@ -169,10 +163,6 @@
 }
 
 @media (max-width: 568px) {
-  .experience-section {
-    padding: 60px 20px;
-  }
-
   .experience-timeline::before {
     display: none;
   }

@@ -1,11 +1,12 @@
-.contact-section {
-  padding: 100px 40px;
-  background: #0a0a0a;
+.contact-page {
+  min-height: calc(100vh - 80px);
 }
 
 .contact-container {
   max-width: 1200px;
   margin: 0 auto;
+  padding: 60px 40px 100px;
+  background: #0a0a0a;
 }
 
 .contact-content {
@@ -226,6 +227,10 @@ a.contact-value:hover {
 }
 
 @media (max-width: 968px) {
+  .contact-container {
+    padding: 40px 20px 60px;
+  }
+
   .contact-content {
     grid-template-columns: 1fr;
     gap: 40px;
@@ -237,10 +242,6 @@ a.contact-value:hover {
 }
 
 @media (max-width: 568px) {
-  .contact-section {
-    padding: 60px 20px;
-  }
-
   .contact-form {
     padding: 25px;
   }
